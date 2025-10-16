@@ -1,0 +1,6 @@
+framework module Pods_SwiftCoding {
+  umbrella header "Pods-SwiftCoding-umbrella.h"
+
+  export *
+  module * { export * }
+}

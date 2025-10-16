@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ThirdViewController" customModule="SwiftCoding" customModuleProvider="target">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="p04-1v-9Fy">
+                    <rect key="frame" x="163" y="381" width="55" height="35"/>
+                    <autoresizingMask key="autoresizingMask"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" title="Add"/>
+                    <connections>
+                        <action selector="add:" destination="-1" eventType="touchUpInside" id="5ca-hO-GGW"/>
+                    </connections>
+                </button>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ild-ru-rOc">
+                    <rect key="frame" x="96.666666666666686" y="731.33333333333337" width="200" height="66.666666666666629"/>
+                    <color key="backgroundColor" red="0.3921568627" green="0.83921568629999999" blue="0.2666666667" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="width" secondItem="ild-ru-rOc" secondAttribute="height" multiplier="3:1" id="RMu-jW-9cM"/>
+                        <constraint firstAttribute="width" constant="200" id="X9Z-ed-4aE"/>
+                        <constraint firstAttribute="width" secondItem="ild-ru-rOc" secondAttribute="height" multiplier="3:1" id="ktH-Gu-sHK"/>
+                    </constraints>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" title="Move Next page"/>
+                    <connections>
+                        <action selector="nextPageAct:" destination="-1" eventType="touchUpInside" id="NRd-Fk-CgQ"/>
+                    </connections>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ThirdPage" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MI1-hL-Nvk">
+                    <rect key="frame" x="146.66666666666666" y="416" width="100" height="20.333333333333314"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="100" id="3La-SQ-2Gq"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3S0-QI-o1m">
+                    <rect key="frame" x="154" y="450" width="86" height="35"/>
+                    <autoresizingMask key="autoresizingMask"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" title="Remove"/>
+                    <connections>
+                        <action selector="remove:" destination="-1" eventType="touchUpInside" id="a6f-lc-6Aw"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="MI1-hL-Nvk" firstAttribute="centerY" secondItem="i5M-Pr-FkT" secondAttribute="centerY" id="7eI-Kq-dav"/>
+                <constraint firstItem="MI1-hL-Nvk" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="I9F-Bs-qwW"/>
+                <constraint firstItem="ild-ru-rOc" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="g7I-l0-86K"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="ild-ru-rOc" secondAttribute="bottom" constant="20" id="nqn-J0-O0v"/>
+            </constraints>
+            <variation key="default">
+                <mask key="subviews">
+                    <exclude reference="ild-ru-rOc"/>
+                    <exclude reference="MI1-hL-Nvk"/>
+                </mask>
+            </variation>
+            <point key="canvasLocation" x="21" y="20"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
